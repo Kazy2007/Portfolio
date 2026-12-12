@@ -1,0 +1,63 @@
+:root{
+    --main-color: #1e3a5f;
+    --hover: #0f2440;
+    --text: #1f2933;
+    --text-sub: #4a5a70;
+    --background-color: #ffffff;
+    --background-gray: #f5f7fa;
+    --liner: #e5e9ef;
+    --icon: #d5dde8;
+    --text-footer: #d5dde8;
+}
+
+body {
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+.mono {
+    font-family: "JetBrains Mono", monospace;
+}
+
+.header{
+    position: sticky;
+}
+
+.header,  #top, .footer{
+    margin: 0 auto;
+}
+
+#about, #contact{
+    width: 720px;
+    margin: 0 auto;
+}
+
+.header{
+    border-bottom: 1px solid var(--liner);
+}
+
+.header-inner{
+    height: 72px;
+    max-width: 960px;
+    margin: auto;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-nav ul{
+    display: flex;
+    gap: 8px;
+}
+
+a{
+    color: var(--text);
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+#top{
+    margin: 120px auto;
+}
