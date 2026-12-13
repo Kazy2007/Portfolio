@@ -114,7 +114,7 @@ ul{
 
 .about-grid{
     display: grid;
-    grid-template-columns: 120px 1fr;
+    grid-template-columns: 120px minmax(0, 1fr);
     gap: 16px 24px;
 }
 
@@ -161,18 +161,45 @@ ul{
 
 .contact-grid{
     display: grid;
-    grid-template-columns: 120px 1fr;
+    grid-template-columns: 120px minmax(0, 1fr);
     border-top: solid 1px var(--liner);
     /* border-bottom: solid 1px var(--liner); */
 }
 
+.contact-grid dt,
 .contact-grid dd{
-    padding: 22px;
+    padding: 22px 4px;
     border-bottom: solid 1px var(--liner);
 }
 
 .contact-grid dt{
+    font-size: 14px;
     color: #5b6b80;
-    padding: 22px 0 11px;
-    border-bottom: solid 1px var(--liner);
+}
+
+/* 長いURLを途中で折り返せるようにする */
+.contact-grid dd{
+    overflow-wrap: anywhere;
+}
+
+.footer{
+    background-color: #0f2440;
+    color: #e5e9ef;
+}
+
+.footer p{
+    padding: 28px;
+    text-align: center;
+}
+
+/* スマホ（幅600px以下） */
+@media (max-width: 600px){
+    .about-grid,
+    .contact-grid{
+        grid-template-columns: 80px minmax(0, 1fr);
+    }
+
+    .about-box{
+        padding: 20px;
+    }
 }
