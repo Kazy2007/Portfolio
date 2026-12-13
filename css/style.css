@@ -129,3 +129,50 @@ ul{
     padding: 32px;
     border: solid 1px var(--liner);
 }
+
+#contact{
+    background-color: var(--background-color);
+    padding: 96px 24px;
+}
+
+.contact-inner{
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.contact-inner p{
+    font-size: 14px;
+    color: var(--main-color);
+}
+
+.contact-inner h2{
+    font-size: 32px;
+    color: var(--main-color);
+}
+
+.contact-headline{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-grid{
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    border-top: solid 1px var(--liner);
+    /* border-bottom: solid 1px var(--liner); */
+}
+
+.contact-grid dd{
+    padding: 22px;
+    border-bottom: solid 1px var(--liner);
+}
+
+.contact-grid dt{
+    color: #5b6b80;
+    padding: 22px 0 11px;
+    border-bottom: solid 1px var(--liner);
+}
